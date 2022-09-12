@@ -25,7 +25,10 @@ onEvent('summoningrituals.start', event => {
     // lets a lightning strike hit the altar when starting the ritual
     event.level.spawnLightning(event.pos.x, event.pos.y, event.pos.z, true);
 
-    // if the player does not have 3 levels, cancel the craft
+    // keep in mind the invoking player can be nullish in case the ritual was started by automation
+    if (!event.player) return;
+
+    // if the player does not have at least 3 levels, cancel the craft
     if (event.player.getXpLevel() < 3) {
         event.cancel();
     }
