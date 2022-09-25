@@ -196,14 +196,14 @@ event.recipes.summoningrituals
 
 # Datapack
 
-This section won't explain you how to create datapacks or where to store them. Please read the Minecraft wiki to learn how to create them.
+This section won't explain how to create datapacks or where to store them. Please read the Minecraft wiki to learn how to create them.
 
 ## General Format
 
 The most important thing is that the recipe type needs to be `summoningrituals:altar`.
 
 Here is a brief overview of how a recipe could look:
-```json
+```jsonc
 {
     "type": "summoningrituals:altar",
     "catalyst": { "tag": "forge:ingots" },
@@ -243,7 +243,7 @@ This example will result in the following recipe:<br>
 
 The [Catalyst] can be any `Ingredient` which means tags are also supported. The maximum amount is 1.
 
-```json
+```jsonc
 // any ingot as catalyst
 "catalyst": { "tag": "forge:ingots" }
 // iron ingot as catalyst
@@ -257,7 +257,7 @@ They are not exclusive and a recipe can have both output types.
 
 Outputs need to be grouped inside a JSON array:
 
-```json
+```jsonc
 "outputs": [
     // your item and mob outputs here
 ]
@@ -267,7 +267,7 @@ Outputs need to be grouped inside a JSON array:
 
 For a simple item output, you can use one of the following snippets:
 
-```json
+```jsonc
 // adds 3 Gold Ingots as output
 { "item": "minecraft:gold_ingot", "count": 3 }
 // adds a single Diamond as output
@@ -276,7 +276,7 @@ For a simple item output, you can use one of the following snippets:
 
 In case you want to adjust the [offset], the [spread] or the NBT for an item output in a different way, you can use additional properties:
 
-```json
+```jsonc
 {
     "item": "minecraft:iron_sword",
     "count": 8,
@@ -290,7 +290,7 @@ In case you want to adjust the [offset], the [spread] or the NBT for an item out
 
 You can simply add a mob as output by using the following snippets:
 
-```js
+```jsonc
 // adds a single pig as output
 { "mob": "minecraft:pig" }
 // adds a single Blizz from Thermal as output
@@ -299,7 +299,7 @@ You can simply add a mob as output by using the following snippets:
 
 If you want to edit the count, the [offset], the [spread] and the NBT:
 
-```js
+```jsonc
 {
     "mob": "minecraft:blaze",
     "count": 5,
@@ -315,7 +315,7 @@ Inputs refer to items that are placed on the Altar and consumed within the summo
 
 Inputs need to be grouped inside a JSON array:
 
-```json
+```jsonc
 "inputs": [
     // your inputs here
 ]
@@ -323,7 +323,7 @@ Inputs need to be grouped inside a JSON array:
 
 You can simply add an item input by using the following snippets:
 
-```json
+```jsonc
 // adds 64 Stone as input
 { "ingredient": { "item": "minecraft:stone" }, "count": 64 }
 // adds a single Stone as input
@@ -342,7 +342,7 @@ Sacrifices are mobs that are killed upon starting the ritual. You could also cal
 
 The sacrifices need to be grouped inside a JSON array within a JSON object:
 
-```json
+```jsonc
 // this JSON object holds all information regarding sacrifices
 // optional | if not present, the ritual will not require sacrifices
 "sacrifices": {
@@ -354,7 +354,7 @@ The sacrifices need to be grouped inside a JSON array within a JSON object:
 
 You can simply add a sacrifice by using the following snippets:
 
-```json
+```jsonc
 // adds 3 Pigs as sacrifice
 { "mob": "minecraft:pig", "count": 3 }
 // adds a single Sheep as sacrifice
@@ -367,7 +367,7 @@ You can simply add a sacrifice by using the following snippets:
 
 The region of sacrifices can be altered per recipe as well but it is optional. If not present, the default region (5x3x5) will be used.
 
-```json
+```jsonc
 "sacrifices": {
     "mobs": [],
     "region": { "x": 3, "y": 3, "z": 3 }
@@ -380,7 +380,7 @@ The recipe time defines the number of ticks (20 ticks = 1 second) the ritual req
 
 By default, the recipe time is 100 ticks (5 seconds).
 
-```json
+```jsonc
 // sets the recipe time to 200 ticks (10 seconds)
 "recipe_time": 200
 ```
@@ -393,7 +393,7 @@ The block below defines the exact block that has to be below the altar in order 
 
 By default, it can be any block and it won't be displayed in JEI/REI.
 
-```json
+```jsonc
 // sets the required block below to Stone
 "block_below": { "block": "minecraft:stone" }
 // sets the required block below to a lit Furnace, unlit won't work
@@ -405,7 +405,7 @@ By default, it can be any block and it won't be displayed in JEI/REI.
 This defines whether it has to be day or night in order for the ritual to work. Valid values are `day` and `night` as strings, case insensitive.<br>
 By default, the daytime is set to `any`.
 
-```json
+```jsonc
 "day_time": "day"
 // this works too
 "day_time": "nIGhT"
@@ -416,7 +416,7 @@ By default, the daytime is set to `any`.
 The weather condition defines the weather required in order for the ritual to work. Valid values are `clear`, `rain` and `thunder` as strings, case insensitive. `clear` refers to sunny aka not raining *and* not thundering.<br>
 By default, the weather is set to `any`.
 
-```js
+```jsonc
 "weather": "clear"
 "weather": "rain"
 "weather": "thunder"
