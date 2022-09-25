@@ -37,5 +37,11 @@ Inputs are generally considered items only. They define the items placed inside 
 
 Sacrifices refer to mob inputs. Since they can't be placed inside the Altar, they have to be placed nearby the Altar in a specific Sacrifice Region defined per recipe.
 
+## Sacrifice Region
+
+The Sacrifice Region defines the area around the altar where mobs can be placed in order to be consumed by the ritual.
+
+The default region is `3, 2, 3` which actually resolves to 5x3x5 because the origin is the center of the altar.
+
 <!-- Links -->
 [kubejs]: https://www.curseforge.com/minecraft/mc-mods/kubejs
