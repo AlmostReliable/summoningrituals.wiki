@@ -188,8 +188,8 @@ event.recipes.summoningrituals
     .sacrificeRegion(3, 3)
     .recipeTime(200)
     .blockBelow('minecraft:furnace', { lit: true })
-    .dayTime('day');
-    .weather('clear')
+    .dayTime('day')
+    .weather('clear');
 ```
 
 ![](images/example-recipe.png)
