@@ -18,6 +18,15 @@ The two events share the same event object and expose the following properties:
 This event is fired right after the [Catalyst](Explanation) is inserted and before the ritual is actually started.<br>
 You can check for more conditions here and cancel the event to prevent the altar recipe from starting.
 
+**1.18**
+```js
+onEvent('summoningrituals.start', event => {
+```
+**1.19**
+```js
+SummoningRituals.start(event => {
+```
+
 ```js
 onEvent('summoningrituals.start', event => {
     // you can access the properties mentioned above by using event.level or event.getLevel()
@@ -39,6 +48,15 @@ onEvent('summoningrituals.start', event => {
 
 This event is fired when the ritual is complete and the outputs have already been spawned.<br>
 It can be used to apply more effects to the player or handle achievements or stages.
+
+**1.18**
+```js
+onEvent('summoningrituals.complete', event => {
+```
+**1.19**
+```js
+SummoningRituals.complete(event => {
+```
 
 ```js
 onEvent('summoningrituals.complete', event => {
