@@ -10,8 +10,17 @@ This section explains how to add new recipes with [KubeJS]. The mod has native i
 
 In order to create a custom recipe, you have to use the `event.recipes.summoningrituals.altar` function inside the `recipes` event. It takes a single argument which is the [Catalyst] which can be any `IngredientJS` which means tags are also supported.  The maximum amount is 1.
 
+**1.18**
 ```js
 onEvent('recipes', event => {
+    // starts the altar recipe builder with an Iron Ingot as Catalyst
+    event.recipes.summoningrituals.altar("iron_ingot")
+        // more code
+});
+```
+**1.19**
+```js
+ServerEvents.recipes(event => {
     // starts the altar recipe builder with an Iron Ingot as Catalyst
     event.recipes.summoningrituals.altar("iron_ingot")
         // more code
