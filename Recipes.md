@@ -91,9 +91,9 @@ Inputs refer to items that are placed on the Altar and consumed within the summo
 // adds 64 Stone as input
 .input('64x minecraft:stone')
 // adds 2 Stone Swords with specific NBT as input
-.input(Ingredient.of('stone_sword', 2, { Damage: 5 }))
+.input(Item.of('stone_sword', 2, { Damage: 5 }).strongNBT())
 // adds 10 Amethyst Shards as input
-.input(Ingredient.of('amethyst_shard', 10))
+.input(Item.of('amethyst_shard', 10))
 // adds a single Glass Block from the glass tag as input
 .input(Ingredient.of('#forge:glass'))
 // the input function also supports varargs if you prefer that
