@@ -18,7 +18,7 @@ onEvent('recipes', event => {
         // more code
 });
 ```
-**1.19**
+**1.19+**
 ```js
 ServerEvents.recipes(event => {
     // starts the altar recipe builder with an Iron Ingot as Catalyst
