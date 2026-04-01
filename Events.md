@@ -22,7 +22,7 @@ You can check for more conditions here and cancel the event to prevent the altar
 ```js
 onEvent('summoningrituals.start', event => {
 ```
-**1.19**
+**1.19+**
 ```js
 SummoningRituals.start(event => {
 ```
@@ -53,7 +53,7 @@ It can be used to apply more effects to the player or handle achievements or sta
 ```js
 onEvent('summoningrituals.complete', event => {
 ```
-**1.19**
+**1.19+**
 ```js
 SummoningRituals.complete(event => {
 ```
